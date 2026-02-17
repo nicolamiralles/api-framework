@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8" />
+        <title>Site météo de Nicola</title>
+        <link rel ="stylesheet" type="text/css" href="{{ url_for('static', filename='main.css') }}">
+    </head>
+    
+    <body>
+	      
+	    <a href="{{ url_for('index') }}"> Retourner à la page d'accueil </a>
+        <div class="centre">
+
+        <h1> Météo </h1>
+
+		<div class="cadre">
+
+			<p class="date">Aujourd'hui, nous sommes le {{ texte_date }}.</p>
+			
+            <p class="ville">Ville : {{ ville }}</p>
+
+            <img src="{{ image }}" alt="Image météo">
+
+			<p class="temp">Température : {{ tmp }} °C</p>
+
+			<p class="cond">Conditions : {{ cond }}</p>
+
+            <footer class="pied-page">
+                Ce site a été créé par Nicola Miralles – Projet NSI
+            </footer>
+
+		</div>
+        </div>
+
+    </body>
+</html>

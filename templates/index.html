@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8" />
+        <title>Site météo de Nicola - Accueil</title>
+        <link rel ="stylesheet" type="text/css" href="{{ url_for('static', filename='main.css') }}">
+    </head>
+    
+    <body>
+
+		<a href="{{ url_for('meteo')}}"> Météo d'Evian-les-bains </a>
+        
+        <div class="centre">
+        <h1>Bienvenue sur le site</h1>
+        
+        
+        <div class="cadre">
+            <h4>Vous êtes sur le site météo de Nicola !</h4>
+
+            <form method="POST" action="{{ url_for('meteo') }}">
+             <label for="ville">Choisissez une ville :</label><br><br>
+             
+             <select name="ville" id="ville" class="menu-deroulant">
+                <option value="Paris">Paris</option>
+                <option value="Lyon">Lyon</option>
+                <option value="Marseille">Marseille</option>
+                <option value="Evian-les-bains">Évian-les-Bains</option>
+                <option value="Nice">Nice</option>
+             </select><br><br>
+
+             <button type="submit" class="bouton">Voir la météo</button>
+            </form>
+
+            </div>
+
+            <footer class="pied-page">
+                Ce site a été créé par Nicola Miralles – Projet NSI
+            </footer>
+
+        </div>
+        </div>
+
+    </body>
+</html>
